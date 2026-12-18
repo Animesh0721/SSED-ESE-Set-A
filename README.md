@@ -222,6 +222,8 @@ Best of Luck
 
 - Name: Animesh Pratap Singh
 - University Roll Number: 202401100300043
+- Branch: CSEAI
+- Section: A
 - Subject: SSED (AI316B)
 - Project: Online Bookstore - Set A
 
